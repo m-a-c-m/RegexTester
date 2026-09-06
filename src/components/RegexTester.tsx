@@ -222,9 +222,9 @@ export default function RegexTester({ locale = "es" }: Props) {
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-2">
           <MdSearch className="text-primary text-2xl" />
-          <h2 className="text-xl font-bold text-white">
+          <p className="text-xl font-bold text-white">
             {isEs ? "Regex Tester" : "Regex Tester"}
-          </h2>
+          </p>
           {matches.length > 0 && (
             <span className="ml-1 px-2 py-0.5 rounded-full bg-primary/20 text-primary text-xs font-semibold">
               {matches.length >= MAX_MATCHES
